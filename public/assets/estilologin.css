@@ -1,0 +1,465 @@
+/* ======== ESTILOS GLOBALES ======== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Open Sans', sans-serif;
+  background-color: #fff;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.container {
+  padding: 0 15px;
+  margin: 0 auto;
+  max-width: 1200px;
+}
+
+/* ======== GRADIENTES Y FORMULARIOS ======== */
+.gradient-custom-2 {
+  background: linear-gradient(to right, #6e9c3a, #6e9c3a, #a1d06c, #a1d06c);
+}
+
+@media (min-width: 768px) {
+  .gradient-form {
+    height: 100vh !important;
+  }}
+
+@media (min-width: 769px) {
+  .gradient-custom-2 {
+    border-top-right-radius: .3rem;
+    border-bottom-right-radius: .3rem;
+  }
+}
+
+/* ======== ENCABEZADO ======== */
+.landing-page header {
+  background: linear-gradient(0.25turn, #6e9c3a, #6e9c3a, #a1d06c, #fab700, #d65d00);
+  padding: 10px 20px;
+}
+
+.landing-page header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap; /* se adapta en pantallas pequeñas */
+}
+
+/* Logo */
+.logo {
+  width: 70px;
+  height: auto;
+  filter: invert(1);
+}
+
+/* Grupo del logo y nombre */
+.grupo-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nombre-sitio {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+/* Navegación */
+.links {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.links a {
+  color: white;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.links a:hover {
+  color: #000000;
+}
+
+/* ======== ADAPTACIÓN MÓVIL ======== */
+@media (max-width: 767px) {
+  .landing-page header .container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .logo {
+    width: 60px;
+  }
+
+  .nombre-sitio {
+    font-size: 20px;
+  }
+
+  .links {
+    justify-content: center;
+    gap: 12px;
+    margin-top: 10px;
+  }
+
+  .links a {
+    font-size: 16px;
+  }
+}
+
+a {/* Start Global Rules */
+  text-decoration: none;
+}
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  
+  
+}
+.container {
+  padding-left: 15px;
+  padding-right: 15px;
+  margin-left: auto;
+  margin-right: auto;
+  
+}
+/* Small */
+@media (min-width: 768px) {
+  .container {
+    width: 750px;
+  }
+}
+/* Medium */
+@media (min-width: 992px) {
+  .container {
+    width: 970px;
+  }
+}
+/* Large */
+@media (min-width: 1200px) {
+  .container {
+    width: 1170px;
+  }
+}
+/* End Global Rules */
+
+
+.info-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  height: 100vh;
+  padding-left: 60px;
+}
+
+.info {
+  text-align: left;
+  max-width: 600px;
+}
+
+.landing-page .content .info {
+  text-align: left;
+  margin-left: 60px;  /* Puedes ajustar este valor */
+  max-width: 600px;
+}
+.landing-page .content .info h1 {
+  color: #ffffff;
+  font-size: 70px;
+  
+  
+}
+.landing-page .content .info p {
+  margin: 0;
+  line-height: 1.6;
+  font-size: 25px;
+  color: #ffffff;
+  
+}
+.landing-page .content .info button {
+  border: 0;
+  border-radius: 20px;
+  padding: 12px 30px;
+  margin-top: 30px;
+  cursor: pointer;
+  color: #FFF;
+  background-color: #a1d06c;
+}
+.landing-page .content .image img {
+  max-width: 100%;
+}
+/* End Landing Page */
+#carouselExampleIndicators {
+  margin-top: 60px;
+}
+.slider-img {
+    width: 100%;
+  height: 600px; /* Ajusta según el espacio que quieras */
+  object-fit: cover;
+  object-position: center;
+  background-color: #fff; /* o cualquier fondo deseado */
+}
+.info-extra {
+  background-color: #fff;
+  padding: 60px 0;
+}
+
+.icono {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease; /* Para animación al pasar el mouse */
+}
+
+.icono:hover {
+  transform: scale(1.05); /* Efecto de zoom al pasar el cursor */
+}
+
+.info-extra h2 {
+  color: #3a5d23;
+  font-weight: 700;
+}
+
+.info-extra h3 {
+  color: #3a5d23;
+  font-size: 1.25rem;
+  margin-top: 15px;
+}
+
+.info-extra p {
+  color: #555;
+  font-size: 1rem;
+}
+
+
+
+.servicios {
+  padding: 60px 20px;
+  background-color: #f8f9fa;
+}
+
+.servicios h2 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #2e7d32; /* Verde oscuro */
+  margin-bottom: 40px;
+}
+
+.servicios .icono {
+  font-size: 3rem;
+  color: #ff9800; /* Naranja */
+  margin-bottom: 15px;
+}
+
+.servicios h4 {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.servicios p {
+  color: #555;
+  font-size: 1rem;
+  padding: 0 10px;
+}
+.testimonios blockquote {
+  font-style: italic;
+  font-size: 1.1rem;
+  color: #333;
+}
+/* estilo de l */
+/* Título de la sección */
+.titulo-seccion {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+/* Tarjetas de la galería */
+.card-galeria {
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    padding-bottom: 10px;
+}
+
+.card-galeria:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Imagen dentro de la tarjeta */
+.card-galeria img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-bottom: 2px solid #eee;
+}
+
+/* Texto dentro de la tarjeta */
+.card-galeria h5 {
+    font-size: 1.1rem;
+    margin-top: 10px;
+    color: #27ae60;
+    font-weight: bold;
+}
+
+/* ==========================
+   Sección "¿Sabías que...?"
+   ========================== */
+
+/* Contenedor */
+.sabias-que {
+  background: linear-gradient(180deg, #f6fbf7 0%, #ffffff 100%);
+  padding: 60px 0;
+  color: #1f2933;
+}
+
+/* Título */
+.sabias-que .titulo {
+  font-size: 2rem;
+  color: #2e7d32;
+  font-weight: 700;
+  margin-bottom: 28px;
+  letter-spacing: .2px;
+}
+
+/* Grid responsivo (usa container/row/col de Bootstrap) */
+.sq-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+  align-items: stretch;
+}
+
+/* Tarjeta principal (no pisa .card de Bootstrap) */
+.sq-card {
+  background: linear-gradient(180deg, #ffffff 0%, #fbfffb 100%);
+  border-radius: 14px;
+  padding: 18px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+  transition: transform .35s cubic-bezier(.2,.9,.3,1), box-shadow .35s ease, filter .35s ease;
+  overflow: hidden;
+  position: relative;
+  border: 1px solid rgba(34, 197, 94, 0.06);
+}
+
+/* Hover efecto */
+.sq-card:hover {
+  transform: translateY(-8px) scale(1.01);
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.12);
+  filter: saturate(1.03);
+}
+
+/* Icono grande circular */
+.sq-card .icon-wrap {
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 30% 20%, rgba(46,125,50,0.12), rgba(46,125,50,0.06) 40%, transparent 60%);
+  margin-bottom: 12px;
+  transition: transform .25s ease;
+}
+.sq-card:hover .icon-wrap {
+  transform: scale(1.08);
+}
+
+/* Icono (usa bootstrap icons) */
+.sq-card .icon-wrap .bi {
+  font-size: 30px;
+  color: #2e7d32;
+  line-height: 1;
+}
+
+/* Título dentro de la tarjeta */
+.sq-card h5 {
+  margin: 8px 0 6px;
+  font-size: 1.05rem;
+  color: #113; /* ligero contraste */
+  font-weight: 700;
+}
+
+/* Texto descriptivo */
+.sq-card p {
+  margin: 0;
+  color: #4b5563;
+  font-size: .95rem;
+  line-height: 1.5;
+  padding: 0 6px;
+}
+
+/* Pequeña etiqueta/flag en la esquina */
+.sq-card::after {
+  content: "";
+  position: absolute;
+  right: -60px;
+  top: -40px;
+  width: 140px;
+  height: 140px;
+  background: radial-gradient(circle at 10% 10%, rgba(46,125,50,0.06), transparent 40%);
+  transform: rotate(20deg);
+  pointer-events: none;
+  opacity: .9;
+}
+
+/* Botón opcional dentro de la tarjeta */
+.sq-card .sq-btn {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #28a745 0%, #1e7e34 100%);
+  color: #fff;
+  font-weight: 600;
+  font-size: .9rem;
+  text-decoration: none;
+  transition: transform .18s ease, box-shadow .18s ease, opacity .18s ease;
+  box-shadow: 0 6px 18px rgba(14, 165, 88, 0.14);
+}
+.sq-card .sq-btn:hover { transform: translateY(-3px); opacity: .98; }
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .sabias-que { padding: 36px 10px; }
+  .sq-card { padding: 14px; border-radius: 12px; }
+  .sq-card .icon-wrap { width: 64px; height: 64px; }
+  .sq-card .icon-wrap .bi { font-size: 26px; }
+}
+
+/* Animación sutil al cargar (fade + up) */
+.sq-animate {
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity .6s ease, transform .6s ease;
+}
+.sq-animate.sq-inview {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+

@@ -1,0 +1,423 @@
+/* estilos del encabezado*/
+.gradient-custom-2 {
+/* fallback for old browsers */
+background: #fccb90;
+
+/* Chrome 10-25, Safari 5.1-6 */
+background: -webkit-linear-gradient(to right, #6e9c3a, #6e9c3a, #a1d06c, #a1d06c);
+
+/* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+background: linear-gradient(#a1d06c);
+}
+
+@media (min-width: 768px) {
+.gradient-form {
+height: 100vh !important;
+}
+}
+@media (min-width: 769px) {
+.gradient-custom-2 {
+border-top-right-radius: .3rem;
+border-bottom-right-radius: .3rem;
+}
+}
+/* ======== ENCABEZADO ======== */
+.landing-page header {
+  background: linear-gradient(0.25turn, #6e9c3a, #6e9c3a, #a1d06c, #fab700, #d65d00);
+  padding: 10px 20px;
+}
+
+.landing-page header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap; /* se adapta en pantallas pequeñas */
+}
+
+/* Logo */
+.logo {
+  width: 70px;
+  height: auto;
+  filter: invert(1);
+}
+
+/* Grupo del logo y nombre */
+.grupo-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nombre-sitio {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+/* Navegación */
+.links {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.links a {
+  color: white;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.links a:hover {
+  color: #000000;
+}
+
+/* ======== ADAPTACIÓN MÓVIL ======== */
+@media (max-width: 767px) {
+  .landing-page header .container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .logo {
+    width: 60px;
+  }
+
+  .nombre-sitio {
+    font-size: 20px;
+  }
+
+  .links {
+    justify-content: center;
+    gap: 12px;
+    margin-top: 10px;
+  }
+
+  .links a {
+    font-size: 16px;
+  }
+}
+
+
+a {/* Start Global Rules */
+  text-decoration: none;
+}
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  
+  
+}
+.container {
+  padding-left: 15px;
+  padding-right: 15px;
+  margin-left: auto;
+  margin-right: auto;
+  
+}
+/* Small */
+@media (min-width: 768px) {
+  .container {
+    width: 750px;
+  }
+}
+/* Medium */
+@media (min-width: 992px) {
+  .container {
+    width: 970px;
+  }
+}
+/* Large */
+@media (min-width: 1200px) {
+  .container {
+    width: 1170px;
+  }
+}
+/* End Global Rules */
+
+.info-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  height: 100vh;
+  padding-left: 60px;
+}
+
+.info {
+  text-align: left;
+  max-width: 600px;
+}
+
+.landing-page .content .info {
+  text-align: left;
+  margin-left: 60px;  /* Puedes ajustar este valor */
+  max-width: 600px;
+}
+.landing-page .content .info h1 {
+  color: #ffffff;
+  font-size: 70px;
+  
+  
+}
+.landing-page .content .info p {
+  margin: 0;
+  line-height: 1.6;
+  font-size: 25px;
+  color: #ffffff;
+  
+}
+.landing-page .content .info button {
+  border: 0;
+  border-radius: 20px;
+  padding: 12px 30px;
+  margin-top: 30px;
+  cursor: pointer;
+  color: #FFF;
+  background-color: #a1d06c;
+}
+.landing-page .content .image img {
+  max-width: 100%;
+}
+/* estilo del banner */
+.banner-carousel {
+  height: 700px; /* ajusta el valor según el alto deseado */
+  object-fit: cover;
+}
+.filtros {
+  background-color: #faf7f2;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+/* estilo de los productos */
+.categoria-slider {
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+
+.categoria-card {
+  min-width: 200px;
+  height: 130px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 12px;
+  position: relative;
+  flex: 0 0 auto;
+  scroll-snap-align: start;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+  font-size: 16px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.categoria-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+.categoria-card span {
+  position: relative;
+  z-index: 1;
+}
+
+
+.tarjeta-producto {
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-in-out;
+  height: 100%;
+}
+
+.tarjeta-producto:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.imagen-producto img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.tarjeta-producto:hover .imagen-producto img {
+  transform: scale(1.05);
+}
+
+.contenido-producto {
+  padding: 15px;
+}
+
+.contenido-producto h5 {
+  font-weight: bold;
+  color: #4a7c12;
+}
+
+.sku {
+  font-size: 0.85rem;
+  color: #999;
+}
+
+.precio {
+  margin-top: 10px;
+}
+
+.precio .internet {
+  color: #d9534f;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.precio .normal {
+  text-decoration: line-through;
+  color: #888;
+}
+/*diseño para el texto debajo de nuestros productos*/
+/* Tarjeta de producto */
+.producto-card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease-in-out;
+}
+.producto-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Descripción y precio */
+.producto-card .descripcion {
+    color: #6c757d;
+    font-size: 0.9rem;
+    min-height: 40px;
+}
+.producto-card .precio {
+    font-weight: bold;
+    color: #28a745; /* verde */
+    margin-bottom: 20px;
+}
+
+/* Estilo general de botones */
+.btn {
+    border-radius: 30px; /* bordes redondeados */
+    font-weight: 600;
+    padding: 10px 18px;
+    transition: all 0.3s ease;
+}
+
+/* Botón principal (Ver Producto) */
+.btn-primary {
+    background: linear-gradient(135deg, #007bff, #0056b3);
+    border: none;
+    color: white;
+    box-shadow: 0 4px 12px rgba(0, 123, 255, 0.3);
+}
+.btn-primary:hover {
+    background: linear-gradient(135deg, #0056b3, #003d82);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 123, 255, 0.4);
+}
+
+/* Botón WhatsApp */
+.btn-success {
+    background: linear-gradient(135deg, #25d366, #128c7e);
+    border: none;
+    background: #28a745; /* verde */
+    color: white;
+    box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
+}
+.btn-success:hover {
+    background: linear-gradient(135deg, #128c7e, #075e54);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(18, 140, 126, 0.4);
+}
+
+/* Botón deshabilitado */
+.btn-secondary {
+    background: #ccc;
+    border: none;
+    color: #666;
+    cursor: not-allowed;
+}
+
+.card-img-top {
+    height: 220px;              /* 🔹 Altura fija para todas las imágenes */
+    object-fit: cover;          /* 🔹 Mantiene proporción y recorta exceso */
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+
+/* Contenedor de la tarjeta */
+.card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+/* Al pasar por encima la tarjeta se eleva */
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Imagen con efecto suave */
+.card img {
+    transition: transform 0.4s ease, filter 0.4s ease;
+    border-bottom: 1px solid #eee;
+}
+
+/* Resalte de imagen al hover */
+.card:hover img {
+    transform: scale(1.08); /* zoom */
+    filter: brightness(1.1); /* un poco más brillante */
+}
+
+/* Resalte de imagen al hover de las categorias*/
+
+.categoria-card {
+    position: relative;
+    height: 120px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.categoria-card span {
+    color: #fff;
+    font-weight: bold;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.8);
+    background: rgba(0,0,0,0.4);
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+}
+
+/* 🔥 Efecto hover */
+.categoria-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+}
+
+.categoria-card:hover span {
+    background: rgba(0, 123, 255, 0.7); /* azul transparente */
+}
